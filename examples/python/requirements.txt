@@ -1,0 +1,2 @@
+x402[httpx,evm,svm]==2.31.0
+eth-account==0.14.0

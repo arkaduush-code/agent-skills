@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vanbornlabs": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://vanbornlabs.com/mcp"]
+    }
+  }
+}
