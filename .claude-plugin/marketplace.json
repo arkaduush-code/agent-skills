@@ -1,0 +1,21 @@
+{
+  "name": "vanbornlabs",
+  "owner": {
+    "name": "Van Born Labs",
+    "url": "https://vanbornlabs.com"
+  },
+  "metadata": {
+    "description": "Van Born Labs pay-per-call data tools for AI agents: remote MCP server plus an agent skill. Paid with x402 in USDC, no signup or API key.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vanbornlabs",
+      "source": "./plugins/vanbornlabs",
+      "description": "Connects the Van Born Labs remote MCP server (https://vanbornlabs.com/mcp) and adds a skill that explains tool discovery, x402 payment and pricing.",
+      "version": "1.0.0",
+      "category": "data",
+      "homepage": "https://vanbornlabs.com/products/mcp/"
+    }
+  ]
+}

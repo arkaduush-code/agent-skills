@@ -12,6 +12,25 @@ npx skills add arkaduush-code/agent-skills
 
 Or copy [`SKILL.md`](./SKILL.md) into your agent's skills folder.
 
+## Install as a plugin (MCP server + skill)
+
+This repo is also a plugin marketplace. The `vanbornlabs` plugin in
+[`plugins/vanbornlabs`](./plugins/vanbornlabs) connects the remote MCP server
+`https://vanbornlabs.com/mcp` and adds the skill.
+
+Claude Code:
+
+```text
+/plugin marketplace add arkaduush-code/agent-skills
+/plugin install vanbornlabs@vanbornlabs
+```
+
+Cursor: [Add the MCP server](cursor://anysphere.cursor-deeplink/mcp/install?name=vanbornlabs&config=eyJ1cmwiOiJodHRwczovL3ZhbmJvcm5sYWJzLmNvbS9tY3AifQ==),
+or put `{"mcpServers":{"vanbornlabs":{"url":"https://vanbornlabs.com/mcp"}}}` in
+`~/.cursor/mcp.json`.
+
+Listing tools and `find_tool` are free. Paid tools return x402 payment instructions.
+
 ## What the skill covers
 
 - Finding tools: [llms.txt](https://vanbornlabs.com/llms.txt), the

@@ -1,0 +1,15 @@
+{
+  "name": "vanbornlabs",
+  "version": "1.0.0",
+  "description": "Van Born Labs pay-per-call data tools over MCP: web, SEO, DNS, email, company checks, crypto safety, sanctions screening and more. Free tool listing and find_tool search; paid tools return x402 payment instructions (USDC on Base, Solana, Polygon, Arbitrum).",
+  "author": {
+    "name": "Van Born Labs",
+    "url": "https://vanbornlabs.com"
+  },
+  "homepage": "https://vanbornlabs.com/products/mcp/",
+  "repository": "https://github.com/arkaduush-code/agent-skills",
+  "license": "MIT",
+  "keywords": ["mcp", "x402", "pay-per-call", "data-api", "agent-tools", "usdc"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://vanbornlabs.com/privacy/"
+}

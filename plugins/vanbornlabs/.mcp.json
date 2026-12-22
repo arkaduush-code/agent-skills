@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vanbornlabs": {
+      "type": "http",
+      "url": "https://vanbornlabs.com/mcp"
+    }
+  }
+}
